@@ -1,4 +1,4 @@
-### Hi, I'm Omar
+## Omar Đečević
 
 Backend developer from Podgorica, Montenegro. I work mostly with **PHP & Laravel** at [Prime Insights](https://primeinsights.com/), and lately I've been learning **Go**.
 
